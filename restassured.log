@@ -1,0 +1,37 @@
+Request method:	GET
+Request URI:	https://postman-echo.com/get
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Date: Fri, 01 Aug 2025 17:19:25 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 425
+Connection: keep-alive
+Server: nginx
+ETag: W/"1a9-DRMYwV2dZ5AC+SK3zHLlSeUfDwA"
+set-cookie: sails.sid=s%3AD2pb_otNM0Vek2sRhwtDbG8Byu7qrGA_.i3Y8sLjCJ0SyAF845uyAX%2FM7OHIIptun8o2Th24Tvl4; Path=/; HttpOnly
+
+{
+    "args": {
+        
+    },
+    "headers": {
+        "host": "postman-echo.com",
+        "x-request-start": "t1754068765.717",
+        "connection": "close",
+        "x-forwarded-proto": "https",
+        "x-forwarded-port": "443",
+        "x-amzn-trace-id": "Root=1-688cf71d-1478b7fc14f7e1333991c8f1",
+        "accept": "*/*",
+        "user-agent": "Apache-HttpClient/4.5.13 (Java/23)",
+        "accept-encoding": "gzip,deflate"
+    },
+    "url": "https://postman-echo.com/get"
+}
